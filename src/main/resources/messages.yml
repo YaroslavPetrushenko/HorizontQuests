@@ -1,0 +1,209 @@
+# HorizontQuests Messages v1.0
+# Файл сообщений (RU/EN)
+
+# Префикс
+prefix: "§b§lHorizontQuests §8» "
+
+# Общие ошибки
+no_permission: "§cУ вас нет прав для выполнения этой команды!"
+player_only: "§cЭта команда доступна только игрокам!"
+quest_not_found: "§cКвест с ID '%0%' не найден!"
+quest_already_active: "§cУ вас уже активен этот квест!"
+quest_already_completed: "§cВы уже завершили этот квест!"
+quest_on_cooldown: "§cКвест на кулдауне. Осталось: %0% сек."
+quest_requirements_not_met: "§cВы не соответствуете требованиям квеста!"
+quest_max_active: "§cУ вас уже максимальное количество активных квестов (%0%)!"
+quest_not_active: "§cУ вас нет активного квеста с ID '%0%'!"
+invalid_arguments: "§cНеверные аргументы! Использование: %0%"
+database_error: "§cОшибка базы данных. Обратитесь к администратору."
+
+# Команды игрока
+cmd_quests_menu_open: "§aМеню квестов открыто!"
+cmd_quests_list_header: "§b§l=== Список квестов (%0%) ==="
+cmd_quests_list_entry: "  %0% - %1% §7[%2%]"
+cmd_quests_list_empty: "§7Нет доступных квестов в этой категории."
+cmd_quests_accept_success: "§a§l[Квест принят] §r§7Вы взяли квест: %0%!"
+cmd_quests_accept_failed: "§cНе удалось взять квест: %0%"
+cmd_quests_abandon_success: "§a§l[Квест отменен] §r§7Квест %0% отменен."
+cmd_quests_abandon_failed: "§cНельзя отменить этот квест!"
+cmd_quests_progress_header: "§b§l=== Прогресс квеста: %0% ==="
+cmd_quests_progress_entry: "  §7%0%: §a%1%/%2% %3%"
+cmd_quests_progress_completed: "  §a✓ %0% - ЗАВЕРШЕНО"
+cmd_quests_journal_header: "§b§l=== Журнал квестов ==="
+cmd_quests_journal_completed: "  §a✓ %0% - %1% (§eнаграда получена§a)"
+cmd_quests_journal_failed: "  §c✗ %0% - %1% (§cпровален§c)"
+cmd_quests_journal_empty: "§7Журнал пуст."
+cmd_quests_rewards_header: "§b§l=== Награды за квест: %0% ==="
+cmd_quests_rewards_money: "  §6Деньги: %0%$"
+cmd_quests_rewards_exp: "  §bОпыт: %0%"
+cmd_quests_rewards_item: "  §eПредмет: %0% x%1%"
+cmd_quests_rewards_command: "  §cКоманда: %0%"
+cmd_quests_rewards_permission: "  §dПермишен: %0%"
+cmd_quests_rewards_reputation: "  §6Репутация: %0% (+%1%)"
+cmd_quests_rewards_towny: "  §eTowny: +%0% чанков, нация %1% (+%2%)"
+cmd_quests_help_header: "§b§l=== Помощь HorizontQuests ==="
+cmd_quests_help_menu: "  §e/quests menu §7- Открыть главное меню"
+cmd_quests_help_list: "  §e/quests list [category] §7- Список квестов"
+cmd_quests_help_accept: "  §e/quests accept <id> §7- Взять квест"
+cmd_quests_help_abandon: "  §e/quests abandon <id> §7- Отменить квест"
+cmd_quests_help_progress: "  §e/quests progress [id] §7- Прогресс квеста"
+cmd_quests_help_journal: "  §e/quests journal §7- Журнал выполненных"
+cmd_quests_help_rewards: "  §e/quests rewards <id> §7- Просмотр наград"
+cmd_quests_help_help: "  §e/quests help §7- Эта справка"
+
+# Команды админа
+cmd_admin_create_success: "§a§l[Админ] §r§7Квест создан: %0%"
+cmd_admin_create_failed: "§cОшибка создания квеста: %0%"
+cmd_admin_edit_success: "§a§l[Админ] §r§7Квест отредактирован: %0%"
+cmd_admin_delete_success: "§a§l[Админ] §r§7Квест удален: %0%"
+cmd_admin_reload_success: "§a§l[Админ] §r§7Конфиги перезагружены!"
+cmd_admin_give_success: "§a§l[Админ] §r§7Квест %0% выдан игроку %1%"
+cmd_admin_complete_success: "§a§l[Админ] §r§7Квест %0% принудительно завершен для %1%"
+cmd_admin_reset_success: "§a§l[Админ] §r§7Прогресс квеста %0% сброшен для %1%"
+cmd_admin_list_header: "§b§l=== Все квесты (%0%) ==="
+cmd_admin_list_entry: "  %0% - %1% [%2%]"
+
+# Наградные сообщения
+reward_money: "§a§l[Награда] §r§7Получено §6%0%$§7!"
+reward_experience: "§a§l[Награда] §r§7Получено §b%0%§7 опыта!"
+reward_item: "§a§l[Награда] §r§7Получен предмет: §e%0% x%1%§7!"
+reward_permission: "§a§l[Награда] §r§7Получен пермишен: §d%0%§7!"
+reward_reputation: "§a§l[Награда] §r§7Репутация §6%0% §7увеличена на §e%1%§7!"
+reward_towny_claim: "§a§l[Награда] §r§7Город получил §e%0%§7 чанков!"
+reward_towny_nation: "§a§l[Награда] §r§7Репутация нации §6%0% §7увеличена на §e%1%§7!"
+reward_towny_bank: "§a§l[Награда] §r§7Казна города пополнена на §6%0%$§7!"
+
+# Прогресс квестов
+quest_started: "§a§l[Квест начат] §r§7%0%!"
+quest_objective_progress: "§e§l[Прогресс] §r§7%0%: %1%/%2%"
+quest_objective_complete: "§a§l[Цель выполнена] §r§7%0%!"
+quest_completed: "§a§l[КВЕСТ ВЫПОЛНЕН] §r§7%0%! §6Награды получены."
+quest_failed: "§c§l[Квест провален] §r§7%0%: %1%"
+quest_abandoned: "§c§l[Квест отменен] §r§7%0%"
+
+# Уведомления целей
+notify_kill_start: "§c§l[Охота] §r§7Убейте %0%: %1%/%2%"
+notify_collect_start: "§e§l[Сбор] §r§7Соберите %0%: %1%/%2%"
+notify_deliver_start: "§e§l[Доставка] §r§7Доставить %0% к %1%: %2%/%3%"
+notify_reach_start: "§b§l[Путешествие] §r§7Найдите %0%: %1%/%2%"
+notify_interact_start: "§b§l[Взаимодействие] §r§7Поговорите с %0%: %1%/%2%"
+notify_craft_start: "§e§l[Крафт] §r§7Создайте %0%: %1%/%2%"
+notify_break_start: "§c§l[Добыча] §r§7Сломайте %0%: %1%/%2%"
+notify_place_start: "§e§l[Строительство] §r§7Поставьте %0%: %1%/%2%"
+notify_survive_start: "§c§l[Выживание] §r§7Выживите %0% сек: %1%/%2%"
+notify_discover_start: "§b§l[Исследование] §r§7Найдите %0%: %1%/%2%"
+notify_trade_start: "§e§l[Торговля] §r§7Купите/продайте %0% у %1%: %2%/%3%"
+notify_survive_combat_start: "§c§l[Бой] §r§7Выживите в бою %0% сек: %1%/%2%"
+
+# NPC
+npc_dialogue_start: "§b§l[%0%] §r§7%1%"
+npc_dialogue_option: "  §e%0%§7. %1%"
+npc_no_quests: "§7У меня пока нет заданий для вас."
+npc_quest_completed: "§a§l[%0%] §r§7Отличная работа! Забирайте награду."
+
+# Доски квестов
+board_created: "§a§l[Доска] §r§7Доска '%0%' создана!"
+board_removed: "§a§l[Доска] §r§7Доска '%0%' удалена!"
+board_refreshed: "§a§l[Доска] §r§7Доска обновлена."
+
+# Кулдауны
+cooldown_format: "%0%д %1%ч %2%м %3%с"
+cooldown_remaining: "§7Кулдаун: §c%0%"
+
+# PlaceholderAPI
+placeholder_completed: "%0%"
+placeholder_active: "%0%"
+placeholder_progress: "%0%/%1%"
+placeholder_reputation: "%0%"
+
+# GUI (DeluxeMenus)
+gui_main_title: "§b§l❄ ДОСКА ЗАДАНИЙ ❄"
+gui_daily_name: "§e§lЕжедневные"
+gui_daily_lore:
+  - "§7Ежедневные задания"
+  - "§7Сброс: 00:00 UTC"
+  - "§7Доступно: %bq_daily_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_weekly_name: "§d§lЕженедельные"
+gui_weekly_lore:
+  - "§7Еженедельные задания"
+  - "§7Сброс: Понедельник 00:00 UTC"
+  - "§7Доступно: %bq_weekly_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_combat_name: "§c§lБойцовые"
+gui_combat_lore:
+  - "§7Бойцовские задания"
+  - "§7Доступно: %bq_combat_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_economy_name: "§e§lЭкономические"
+gui_economy_lore:
+  - "§7Экономические задания"
+  - "§7Доступно: %bq_economy_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_event_name: "§b§lСобытийные"
+gui_event_lore:
+  - "§7Событийные задания (Primal Winter, Frozzify)"
+  - "§7Доступно: %bq_event_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_nation_name: "§d§lНациональные"
+gui_nation_lore:
+  - "§7Задания для нации/города"
+  - "§7Доступно: %bq_nation_available%"
+  - ""
+  - "§a▶ Нажмите для просмотра"
+gui_profile_name: "§b§lПрофиль"
+gui_profile_lore:
+  - "§7Ваш прогресс"
+  - "§7Выполнено: %bq_completed%"
+  - "§7Активных: %bq_active%"
+  - "§7Репутация: %bq_reputation%"
+  - ""
+  - "§a▶ Нажмите для деталей"
+gui_close_name: "§cЗАКРЫТЬ"
+gui_close_lore:
+  - "§7Закрыть меню"
+
+# Квестовые меню
+gui_quest_name: "%0%"
+gui_quest_lore:
+  - "%1%"
+  - ""
+  - "§7Сложность: %2%"
+  - "§7Тип: %3%"
+  - ""
+  - "§6Награды:"
+  - "%4%"
+  - ""
+  - "§eПрогресс: %5%/%6%"
+  - ""
+  - "%7%"
+
+gui_quest_accept: "§a▶ Взять квест"
+gui_quest_abandon: "§c▶ Отменить квест"
+gui_quest_progress: "§e▶ Прогресс"
+gui_quest_rewards: "§6▶ Награды"
+gui_quest_locked: "§c🔒 Заблокирован"
+gui_quest_locked_lore:
+  - "§7Требования не выполнены:"
+  - "%0%"
+
+# Категории меню
+gui_category_back: "§c◀ Назад"
+gui_category_back_lore:
+  - "§7Вернуться в главное меню"
+
+# Интеграции
+integration_towny_not_in_town: "§cВы не состоите в городе!"
+integration_towny_not_in_nation: "§cВаш город не в нации!"
+integration_luckperms_group_required: "§cТребуется группа: %0%"
+
+# Отладка
+debug_quest_loaded: "§7[DEBUG] Загружен квест: %0%"
+debug_objective_check: "§7[DEBUG] Проверка цели: %0% = %1%"
+debug_reward_grant: "§7[DEBUG] Выдача награды: %0%"
+debug_condition_check: "§7[DEBUG] Условие %0%: %1%"

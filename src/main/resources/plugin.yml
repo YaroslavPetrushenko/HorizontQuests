@@ -1,0 +1,99 @@
+name: HorizontQuests
+version: 1.0.0
+main: com.horizont.quests.HorizontQuests
+api-version: 1.21
+author: Horizont Team
+description: Система квестов для сервера Horizont (NeoForge/Arclight/Paper 1.21.1)
+website: https://horizont.example.com
+
+depend:
+  - PlaceholderAPI
+  - Vault
+  - LuckPerms
+  - DeluxeMenus
+  - Towny
+  - TownyConquest
+  - EssentialsX
+  - Citizens
+  - Sentinel
+
+softdepend:
+  - TownyChat
+  - Dynmap
+  - ProtocolLib
+  - WorldEdit
+  - WorldGuard
+
+commands:
+  quests:
+    description: Основная команда системы квестов
+    usage: /quests <menu|list|accept|abandon|progress|journal|rewards|help>
+    permission: horizontquests.menu
+    aliases: [q, quest]
+  
+  questadmin:
+    description: Админские команды квестов
+    usage: /questadmin <create|edit|delete|reload|give|complete|reset|list>
+    permission: horizontquests.admin.reload
+    aliases: [qa, questadmin]
+
+permissions:
+  horizontquests.menu:
+    description: Открыть меню квестов
+    default: true
+  horizontquests.list:
+    description: Просмотр списка квестов
+    default: true
+  horizontquests.accept:
+    description: Взять квест
+    default: true
+  horizontquests.abandon:
+    description: Отменить квест
+    default: true
+  horizontquests.progress:
+    description: Просмотр прогресса
+    default: true
+  horizontquests.journal:
+    description: Журнал выполненных квестов
+    default: true
+  horizontquests.rewards:
+    description: Просмотр наград
+    default: true
+  horizontquests.help:
+    description: Помощь
+    default: true
+
+  horizontquests.admin.create:
+    description: Создавать квесты
+    default: op
+  horizontquests.admin.edit:
+    description: Редактировать квесты
+    default: op
+  horizontquests.admin.delete:
+    description: Удалять квесты
+    default: op
+  horizontquests.admin.reload:
+    description: Перезагружать конфиги
+    default: op
+  horizontquests.admin.give:
+    description: Выдавать квесты игрокам
+    default: op
+  horizontquests.admin.complete:
+    description: Принудительно завершать квесты
+    default: op
+  horizontquests.admin.reset:
+    description: Сбрасывать прогресс квестов
+    default: op
+  horizontquests.admin.list:
+    description: Список всех квестов
+    default: op
+
+  horizontquests.winter:
+    description: Доступ к зимним квестам
+    default: false
+  horizontquests.event:
+    description: Доступ к событийным квестам
+    default: false
+  horizontquests.nation:
+    description: Доступ к национальным квестам
+    default: false

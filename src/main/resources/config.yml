@@ -1,0 +1,143 @@
+# HorizontQuests Config v1.0
+# Основной конфигурационный файл плагина системы квестов
+
+# === Основные настройки ===
+quests:
+  auto_save_interval: 300          # Автосохранение каждые 5 минут (секунды)
+  max_active_quests_per_player: 5  # Макс. активных квестов у игрока
+  max_completed_quests_history: 100 # История завершенных квестов
+  auto_accept_on_enter: false       # Автопринятие при входе в зону
+  share_progress_in_party: false    # Общий прогресс в пати
+  abandon_on_death: false           # Сброс при смерти
+  abandon_on_quit: true             # Сброс при выходе
+  show_in_compass: true             # Показывать в компасе
+  show_particles: true              # Частицы при выполнении
+  show_on_map: true                 # Показывать на карте (Dynmap)
+  announce_start: true              # Анонс в чате при старте
+  announce_complete: true           # Анонс при завершении
+  show_in_quest_book: true          # В журнале квестов
+
+# Настройки квестов по умолчанию
+quest_defaults:
+  max_active_per_player: 5
+  default_cooldown: 86400          # 24 часа
+  default_max_completions: 1
+  party_allowed: false
+  min_players: 1
+  max_players: 1
+  abandon_on_death: false
+  abandon_on_quit: true
+
+# Настройки GUI
+gui:
+  menu_title: "§b§l❄ ДОСКА ЗАДАНИЙ ❄"
+  menu_size: 54
+  auto_refresh: 20                  # Тики (1 сек = 20 тиков)
+  close_on_click_outside: true
+  animations: true
+
+# Настройки квестов по категориям
+categories:
+  daily:
+    name: "§e§lЕжедневные"
+    icon: "SUNFLOWER"
+    reset_time: "00:00"  # UTC
+    max_per_day: 3
+  weekly:
+    name: "§d§lЕженедельные"
+    icon: "END_CRYSTAL"
+    reset_day: "MONDAY"
+    reset_time: "00:00"
+    max_per_week: 2
+  combat:
+    name: "§c§lБойцовые"
+    icon: "DIAMOND_SWORD"
+  event:
+    name: "§b§lСобытийные"
+    icon: "SNOWBALL"
+  economy:
+    name: "§e§lЭкономические"
+    icon: "GOLD_INGOT"
+  nation:
+    name: "§d§lНациональные"
+    icon: "BANNER"
+  town:
+    name: "§6§lГородские"
+    icon: "BANNER"
+  main:
+    name: "§b§lСюжетные"
+    icon: "END_CRYSTAL"
+
+# Настройки квестов по типам
+quest_defaults_by_category:
+  daily:
+    max_completions: 1
+    cooldown: 86400
+    max_active: 3
+  weekly:
+    max_completions: 1
+    cooldown: 604800
+    max_active: 2
+  event:
+    max_completions: 1
+    cooldown: 0
+    max_active: 5
+  combat:
+    max_completions: 0
+    cooldown: 3600
+    max_active: 5
+  economy:
+    max_completions: 0
+    cooldown: 1800
+    max_active: 3
+
+# Настройки наград
+rewards:
+  default_money_multiplier: 1.0
+  default_exp_multiplier: 1.0
+  max_money_reward: 100000
+  max_exp_reward: 100000
+
+# Интеграции
+integrations:
+  towny: true
+  towny_conquest: true
+  dynmap: true
+  dynmap_towny: true
+  dynmap_towny_conquest: true
+  dynmap_towny_claims: true
+  dynmap_towny_nations: true
+  dynmap_towny_residents: true
+  dynmap_towny_war: true
+
+# База данных
+database:
+  type: "SQLITE"
+  path: "plugins/HorizontQuests/data.db"
+  backup_interval_hours: 6
+  auto_vacuum: true
+
+# Логирование
+logging:
+  level: "INFO"
+  log_quest_start: true
+  log_quest_complete: true
+  log_quest_abandon: true
+  log_rewards: true
+  log_errors: true
+
+# Отладка
+debug: false
+
+# Настройки квестов (загружаются из packages/)
+packages:
+  enabled:
+    - "main"
+    - "daily"
+    - "weekly"
+    - "event/primal_winter"
+    - "event/frozzify"
+    - "combat"
+    - "economy"
+    - "nation/town_quests"
+    - "nation/nation_war"
