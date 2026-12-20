@@ -61,3 +61,7 @@ mvn clean package
 - `src/main/resources/messages.yml` — тексты сообщений.
 - `src/main/resources/plugin.yml` — команды, права и зависимости.
 - Квесты описываются YAML-файлами в `plugins/HorizontQuests/packages/`.
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
